@@ -6,13 +6,13 @@
 [![security_policy](https://img.shields.io/badge/security-policy-cyan.svg)](https://github.com/dylanmeca/ubuntu-termux/blob/main/SECURITY.md)
 [![Bash](https://img.shields.io/badge/language-Bash-blue.svg)](https://www.gnu.org/software/bash/)
 
-Install Ubuntu on Android using Termux, no need for root.
+Install Ubuntu on Android using Termux, root required.
 
-Develop software using the Ubuntu distribution on your android without the need for root and install software maintained by Canonical.
+Develop software using the Ubuntu distribution on your android and install software maintained by Canonical.
 
 ## Pre-requirements
 
-The requirements to install Ubuntu on android is to have termux installed and within termux it is necessary to have proot installed. It is not necessary to have root.
+The requirements to install Ubuntu on android is to have termux installed
 
 ## Installation
 
@@ -20,8 +20,7 @@ To install Ubuntu in Termux you need to run these commands:
 
 ```shell
 pkg install wget -y
-pkg install proot -y
-wget https://raw.githubusercontent.com/dylanmeca/ubuntu-termux/main/install.sh
+wget https://raw.githubusercontent.com/lin211522-ai/ubuntu-termux/main/install.sh
 chmod +x install.sh
 ./install.sh
 ```
